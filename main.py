@@ -20,7 +20,7 @@ def main():
         elif choice == "2":
             index = input("Enter task index: ")
             if index.isdigit():
-                mark_task_as_complete(int(index))
+                mark_task_as_complete(int(index)- 1)
             else:
                 print("Error: Task index must be a number.")
         elif choice == "3":
